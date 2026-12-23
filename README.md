@@ -72,8 +72,6 @@ Responsive and lightweight website for a local beer provider, featuring a produc
 </p>
 
 <br />
-<br />
-
 ---
 
 ### 📊 GitHub Stats
