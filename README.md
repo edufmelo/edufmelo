@@ -4,7 +4,7 @@ I’m a **Computer Engineering Student** at PUCPR with a strong interest in tech
 
 Currently:
 
-- 🧪 Working as a **QA Intern** at **Obra Prima**
+- 🧪 Working as a **QA Intern** at [**Obra Prima**](https://obraprima.eng.br)
 
 Previously:
 
