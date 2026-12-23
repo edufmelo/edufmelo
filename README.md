@@ -8,7 +8,7 @@ Currently:
 
 Previously:
 
-- 💻 Worked as a Web Development Intern at **Obra Prima**
+- 💻 Worked as a Web Development Intern at [**Obra Prima**](https://obraprima.eng.br)
 
 Here you'll find a few of my academic and personal projects, where I’ve applied what I’ve learned in practice. 🚀
 
@@ -24,7 +24,7 @@ A responsive portfolio website showcasing my work, skills, and background as a C
 
 > 🔗 [edufmelo.com.br](https://edufmelo.com.br)
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="22" style="vertical-align: middle;"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="16" style="vertical-align: middle;"/>
   <a href="https://www.linkedin.com/posts/eduardoferreirademelo_portf%C3%B3lio-website-eduardo-melo-depois-activity-7299573047605215232-i2Z-?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEqYHzQB26lDfpyP7i3L2VAIyJf99eJrwDQ" target="_blank" style="vertical-align: middle; margin-left: 6px;">
     Portfolio Post
   </a>
@@ -40,7 +40,7 @@ Responsive and lightweight website for a local beer provider, featuring a produc
 
 > 🔗 [choppsularaucaria.com.br](https://choppsularaucaria.com.br)
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="22" style="vertical-align: middle;"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="16" style="vertical-align: middle;"/>
   <a href="https://www.linkedin.com/posts/eduardoferreirademelo_projeto-single-page-chopp-sul-arauc%C3%A1ria-activity-7288667519589007360-Lxry?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEqYHzQB26lDfpyP7i3L2VAIyJf99eJrwDQ" target="_blank" style="vertical-align: middle; margin-left: 6px;">
     Landing Page Post
   </a>
