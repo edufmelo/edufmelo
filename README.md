@@ -156,6 +156,11 @@ Responsive and lightweight website for a local beer provider, featuring a produc
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" 
 />
 
+<img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cypressio/cypressio-original.svg" alt="Cypress" width="30px" style="padding-right:10px;" title="Cypress"/>
+<img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" alt="Playwright" width="30px" style="padding-right:10px;" title="Playwright"/>
+<img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" width="30px" style="padding-right:10px;" title="Postman"/>
+<img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" width="30px" style="padding-right:10px;" title="Jira"/>
+
 <br />
 <br />
 
